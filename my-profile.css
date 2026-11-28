@@ -1,0 +1,13 @@
+body {
+  background-color: rgb(55, 239, 239);
+  color: #00b173;
+}
+
+.heading {
+  background-color: aquamarine;
+  border-left: 5px;
+  padding: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 25px;
+}
